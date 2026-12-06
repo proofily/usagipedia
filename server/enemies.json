@@ -1,0 +1,10 @@
+{
+  "enemies": [
+    {
+      "name": "Example Enemy",
+      "icon": "https://placehold.co/256x256/png",
+      "description": "Replace this with a description of the enemy.",
+      "evade": "Replace this with instructions for avoiding the enemy."
+    }
+  ]
+}
